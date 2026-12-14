@@ -20,6 +20,10 @@ description: 將自然語言（中文、英文或混雜描述）轉換為高品�
 3. **雙人男×男「分角色段落」防串詞機制**：
    - 雙人互動時，**必須將「角色 A」與「角色 B」拆成兩個獨立段落**，並以明確定位開頭（例如 `taller man / shorter man`、`man on the left / man on the right`、`male on top / male on bottom`），各自寫出年齡、體型、髮型、服裝與神情，避免 SDXL 把兩人的特徵混淆。
    - **Negative Prompt 必須固定包含女性與性轉排除鎖定**（含 `1girl, female, woman, futanari, breasts, cleavage` 等）。
+4. **插入／性交場景自動強化「內射與汁水淋漓」規則**：
+   - 只要輸入內容包含插入、抽插或性交動作，Positive Prompt 的互動段落與體液狀態必須**自動補入**內射與濕潤光澤標籤，例如：`creampie, gay creampie, cum in ass, cum dripping, dripping from ass, excessive cum, wet, glistening skin, sweat, sticky body fluids`。
+   - **負向提示詞連動防衝突**：觸發本規則時，Negative Prompt **嚴禁出現** `wet, cum, semen, sweat, body fluids` 等排斥液體的詞彙，避免正負面權重對撞導致下半身算糊。
+   - 若使用者有使用對應 LoRA（如 `<lora:Gay_creampie:0.5>`），一併保留於最末段插槽。
 
 ---
 
